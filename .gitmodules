@@ -2,3 +2,11 @@
 	path = debugbreak
 	url = ../../scottt/debugbreak
 	branch = master
+[submodule "rapidjson"]
+	path = rapidjson
+	url = ../../Tencent/rapidjson
+	branch = master
+[submodule "nanosvg"]
+	path = nanosvg
+	url = ../nanosvg
+	branch = main
