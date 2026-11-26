@@ -1,0 +1,4 @@
+[submodule "debugbreak"]
+	path = debugbreak
+	url = ../../scottt/debugbreak
+	branch = master
