@@ -10,3 +10,7 @@
 	path = nanosvg
 	url = ../nanosvg
 	branch = main
+[submodule "openssl"]
+	path = openssl
+	url = ../openssl
+	branch = main
